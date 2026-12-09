@@ -51,7 +51,7 @@ public class MohsinNadaf {
 <td width="42%" valign="top">
 
 🔭 **Building now**
-CineSphere, a personal streaming platform
+Portfolio, my personal website. CineSphere, a personal streaming platform
 
 🌱 **Leveling up**
 Spring Security, JWT, System Design
@@ -124,7 +124,7 @@ Personal streaming platform: **React (Vite)** frontend, **Node.js / Express + FF
 <td width="50%" valign="top">
 
 ### 🏠 [PGmate.in](https://pgmate.in)
-Paying guest accommodation management platform, now expanding its tool suite beyond the **rent receipt** and **food menu** generators.
+Paying guest accommodation management platform, now working on the core functionality of **Owner dashboard** and **Admin dashboard**.
 
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
