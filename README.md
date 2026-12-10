@@ -185,7 +185,7 @@ Paying guest accommodation management platform, now working on the core function
 
 <div align="center">
 
-**Need a Spring Boot REST API, JWT authentication, or a full-stack build?**
+**Need a Custom Software, Spring Boot REST API, JWT authentication, or a full-stack build?**
 **Send me a message and let's talk.**
 
 <br/>
